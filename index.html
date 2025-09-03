@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tailwind CSS</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-[#F2EBF8] flex justify-center items-center min-h-screen">
+
+  <form class="bg-white w-[30%] p-6 rounded-lg shadow-md">
+    <h1 class="font-bold text-2xl text-center mb-4">Faça seu login</h1>
+
+    <div class="flex flex-col mb-4">
+      <label class="text-sm text-gray-500 mb-1" for="email">Email</label>
+      <input
+        class="border border-gray-300 p-2 rounded-md focus:outline-none focus:ring-2 focus:ring-purple-400"
+        type="email"
+        name="email"
+        id="email"
+        placeholder="Digite seu email"
+      />
+    </div>
+
+    <div class="flex flex-col mb-4">
+      <label class="text-sm text-gray-500 mb-1" for="senha">Senha</label>
+      <input
+        class="border border-gray-300 p-2 rounded-md focus:outline-none focus:ring-2 focus:ring-purple-400"
+        type="password"
+        name="senha"
+        id="senha"
+        placeholder="Digite sua senha"
+      />
+    </div>
+
+    <div class="flex items-center justify-between mb-4">
+      <label class="flex items-center text-sm gap-2">
+        <input type="checkbox" name="lembrar" id="lembrar" />
+        Lembrar
+      </label>
+      <a href="#" class="text-[#AF00C3] text-sm font-semibold">Esqueceu a senha?</a>
+    </div>
+
+    <button
+      class="bg-[#AF00C3] text-white font-bold py-3 w-full rounded-md hover:bg-[#9900aa] transition-colors"
+      type="submit"
+    >
+      Fazer Login
+    </button>
+    <p class="text-sm text-center">
+        Não possui uma conta?
+        <a class="font-semibold text-[#AF00C3]"
+        href="">cadastre-se/<a>
+    </p>
+  </form>
+
+</body>
+</html>
